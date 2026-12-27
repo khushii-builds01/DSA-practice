@@ -8,7 +8,7 @@ public class GetHighestLowFreq {
     static int[] getHighestLowestFreq(int[] arr){
         HashMap<Integer,Integer> freq=new HashMap<>();
 
-        //insert data
+        //insert data here
         for(int num:arr){
             freq.put(num,freq.getOrDefault(num,0)+1);
         }
