@@ -1,3 +1,5 @@
+package SortingAlgorithm;
+
 public class SelectionSort {
     static void selectionSort(int[] arr) {
         int n = arr.length;
